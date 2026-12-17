@@ -36,12 +36,12 @@
 | Member | Role | Photo | LinkedIn | GitHub | WhatsApp |
 |---|---|---|---|---|---|
 | Ahmed Khaled | Founder & Web Developer | ✅ | [AhmedElbedfy](https://www.linkedin.com/in/ahmedelbedfy/) | [AhmedElbedfy](https://github.com/AhmedElbedfy) | ⛔ Off |
-| Ahmed Amr | Recruiter | ✅ | ⏳ | ⏳ | ⛔ Off |
+| Ahmed Amr | Recruiter | ✅ | [hrahmedamr](https://www.linkedin.com/in/hrahmedamr/) | ⏳ | ⛔ Off |
 | Ahmed Amer | Senior Recruiter | ✅ | ⏳ | ⏳ | ⛔ Off |
 | Mahmoud Salem | Business Partner | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
 | Ibrahim Esam | UI/UX Designer | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
 | Abdelrhman Shawky | Architect | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
-| Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | [hisham-elamir](https://www.linkedin.com/in/hisham-elamir/) | ⏳ | ⛔ Off |
 
 ⏳ means the icon shows on the site but is greyed out until the real link or photo is added. WhatsApp numbers are not published; the WhatsApp icon stays visible but disabled.
 
