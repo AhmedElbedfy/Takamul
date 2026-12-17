@@ -38,7 +38,7 @@
 | Ahmed Khaled | Founder & Web Developer | ✅ | [AhmedElbedfy](https://www.linkedin.com/in/ahmedelbedfy/) | [AhmedElbedfy](https://github.com/AhmedElbedfy) | ⛔ Off |
 | Ahmed Amr | Recruiter | ✅ | [hrahmedamr](https://www.linkedin.com/in/hrahmedamr/) | ⏳ | ⛔ Off |
 | Ahmed Amer | Senior Recruiter | ✅ | [hrahmedamer](https://www.linkedin.com/in/hrahmedamer/) | ⏳ | ⛔ Off |
-| Mahmoud Salem | Business Partner | ⏳ initials | [mahmoud-salah-taman](https://www.linkedin.com/in/mahmoud-salah-taman-793976115/) | ⏳ | ⛔ Off |
+| Mahmoud Salah Taman | Business Partner | ⏳ initials | [mahmoud-salah-taman](https://www.linkedin.com/in/mahmoud-salah-taman-793976115/) | ⏳ | ⛔ Off |
 | Ibrahim Esam | UI/UX Designer | ⏳ initials | [ebrahim-esam-eldin](https://www.linkedin.com/in/ebrahim-esam-eldin/) | ⏳ | ⛔ Off |
 | Abdelrhman Shawky | Architect | ⏳ initials | [abdelrhman-shawky](https://www.linkedin.com/in/abdelrhman-shawky-457712125/) | ⏳ | ⛔ Off |
 | Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | [hisham-elamir](https://www.linkedin.com/in/hisham-elamir/) | ⏳ | ⛔ Off |
@@ -79,7 +79,7 @@ start index.html      # Windows
 
 ## 📝 Still to do
 
-- Photos for Mahmoud Salem, Ibrahim Esam, Abdelrhman Shawky and Hisham Elamir (they show initials for now). Add them to `images/` and swap the initials block for an `<img class="avatar">`.
+- Photos for Mahmoud Salah Taman, Ibrahim Esam, Abdelrhman Shawky and Hisham Elamir (they show initials for now). Add them to `images/` and swap the initials block for an `<img class="avatar">`.
 - GitHub links for every member except Ahmed Khaled.
 - Real Discord and "Become a Member" links.
 
