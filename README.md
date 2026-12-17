@@ -25,11 +25,25 @@
 |---|---|
 | Hero | Community name, tagline and a "Learn more" button |
 | Who we are | What Takamul is and who founded it |
-| Meet our team | Cards for 7 members with role, short bio and social links |
+| Meet our team | Cards for 7 members with photo, role, short bio and LinkedIn, GitHub and WhatsApp icons |
 | Collaboration projects | Projects the members worked on together |
-| Where to find us | WhatsApp group and Discord server buttons |
+| Where to find us | Discord server button (WhatsApp group shown as closed) |
 | Join us | Call to become a member |
 | Our next gathering | Placeholder for the next meetup |
+
+## 👥 Team
+
+| Member | Role | Photo | LinkedIn | GitHub | WhatsApp |
+|---|---|---|---|---|---|
+| Ahmed Khaled | Founder & Web Developer | ✅ | [AhmedElbedfy](https://www.linkedin.com/in/ahmedelbedfy/) | [AhmedElbedfy](https://github.com/AhmedElbedfy) | ⛔ Off |
+| Ahmed Amr | Recruiter | ✅ | ⏳ | ⏳ | ⛔ Off |
+| Ahmed Amer | Senior Recruiter | ✅ | ⏳ | ⏳ | ⛔ Off |
+| Mahmoud Salem | Business Partner | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Ibrahim Esam | UI/UX Designer | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Abdelrhman Shawky | Architect | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+
+⏳ means the icon shows on the site but is greyed out until the real link or photo is added. WhatsApp numbers are not published; the WhatsApp icon stays visible but disabled.
 
 ## 🛠️ Built with
 
@@ -47,7 +61,7 @@
 Takamul/
 ├── index.html    # The whole page
 ├── styles.css    # Layout and styling
-├── indes.js      # Small script (hero click effect)
+├── script.js     # Fades sections in as you scroll
 └── images/       # Hero background and team photos
 ```
 
@@ -65,9 +79,18 @@ start index.html      # Windows
 
 ## 📝 Still to do
 
-- Add the photos for Mahmoud Salem, Ibrahim Esam, Abdelrhman Shawky and Hisham Elamir (their image files are not in the repo yet).
-- Fill in the real WhatsApp group, Discord and "Become a Member" links.
-- Rename `indes.js` to `script.js` (the page loads `script.js`).
+- Photos for Mahmoud Salem, Ibrahim Esam, Abdelrhman Shawky and Hisham Elamir (they show initials for now). Add them to `images/` and swap the initials block for an `<img class="avatar">`.
+- LinkedIn and GitHub links for every member except Ahmed Khaled.
+- Real Discord and "Become a Member" links.
+
+### Adding a member's link
+
+Replace the greyed-out icon with a link, for example:
+
+```html
+<a href="https://www.linkedin.com/in/their-profile/" target="_blank" rel="noopener noreferrer"
+   class="social-icon social-icon--linkedin" aria-label="Name on LinkedIn" title="LinkedIn"><i class="fab fa-linkedin"></i></a>
+```
 
 ## 👤 Author
 
