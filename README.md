@@ -37,9 +37,9 @@
 |---|---|---|---|---|---|
 | Ahmed Khaled | Founder & Web Developer | ✅ | [AhmedElbedfy](https://www.linkedin.com/in/ahmedelbedfy/) | [AhmedElbedfy](https://github.com/AhmedElbedfy) | ⛔ Off |
 | Ahmed Amr | Recruiter | ✅ | [hrahmedamr](https://www.linkedin.com/in/hrahmedamr/) | ⏳ | ⛔ Off |
-| Ahmed Amer | Senior Recruiter | ✅ | ⏳ | ⏳ | ⛔ Off |
-| Mahmoud Salem | Business Partner | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
-| Ibrahim Esam | UI/UX Designer | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Ahmed Amer | Senior Recruiter | ✅ | [hrahmedamer](https://www.linkedin.com/in/hrahmedamer/) | ⏳ | ⛔ Off |
+| Mahmoud Salem | Business Partner | ⏳ initials | [mahmoud-salah-taman](https://www.linkedin.com/in/mahmoud-salah-taman-793976115/) | ⏳ | ⛔ Off |
+| Ibrahim Esam | UI/UX Designer | ⏳ initials | [ebrahim-esam-eldin](https://www.linkedin.com/in/ebrahim-esam-eldin/) | ⏳ | ⛔ Off |
 | Abdelrhman Shawky | Architect | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
 | Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | [hisham-elamir](https://www.linkedin.com/in/hisham-elamir/) | ⏳ | ⛔ Off |
 
