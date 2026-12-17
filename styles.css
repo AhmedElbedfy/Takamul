@@ -128,14 +128,6 @@ body {
     transform: translateY(-10px);
 }
 
-.team-member img {
-    border-radius: 50%;
-    width: 120px;
-    height: 120px;
-    object-fit: cover;
-    margin-bottom: 20px;
-}
-
 .team-member h3 {
     font-size: 24px;
     margin-bottom: 10px;
@@ -153,10 +145,70 @@ body {
     color: #555;
 }
 
-.social-links a {
-    margin: 0 10px;
+.team-member {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.team-member .description {
+    flex: 1;
+}
+
+.avatar {
+    border-radius: 50%;
+    width: 120px;
+    height: 120px;
+    object-fit: cover;
+    margin-bottom: 20px;
+    box-shadow: 0 0 0 4px #fff, 0 0 0 6px #4a90e2;
+}
+
+.avatar--initials {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: linear-gradient(135deg, #4a90e2, #285a8e);
+    color: #fff;
+    font-size: 40px;
+    font-weight: 600;
+    letter-spacing: 1px;
+    user-select: none;
+}
+
+.social-links {
+    display: flex;
+    justify-content: center;
+    gap: 12px;
+    margin-top: 12px;
+}
+
+.social-icon {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: #eef4fc;
     color: #4a90e2;
-    font-size: 20px;
+    font-size: 18px;
+    text-decoration: none;
+    transition: background-color 0.3s, color 0.3s, transform 0.3s;
+}
+
+a.social-icon:hover {
+    color: #fff;
+    transform: translateY(-2px);
+}
+
+a.social-icon--linkedin:hover { background-color: #0a66c2; }
+a.social-icon--github:hover { background-color: #181717; }
+
+.social-icon.is-disabled {
+    background-color: #f0f0f0;
+    color: #b5b5b5;
+    cursor: not-allowed;
 }
 
 /* Collaboration Projects Section */
@@ -220,6 +272,13 @@ body {
     background-color: #357abd;
 }
 
+.find-us-button.is-disabled,
+.find-us-button.is-disabled:hover {
+    background-color: #c9c9c9;
+    color: #f5f5f5;
+    cursor: not-allowed;
+}
+
 /* Join Us Section */
 .join-us {
     background-color: #f9f9f9;
@@ -281,4 +340,24 @@ body {
 
 .footer-links a:hover {
     color: #fff;
+}
+
+/* Reveal on scroll (script.js) */
+.reveal {
+    opacity: 0;
+    transform: translateY(20px);
+    transition: opacity 0.8s ease-out, transform 0.8s ease-out;
+}
+
+.reveal.is-visible {
+    opacity: 1;
+    transform: none;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .reveal {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
