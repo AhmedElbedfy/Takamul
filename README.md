@@ -40,7 +40,7 @@
 | Ahmed Amer | Senior Recruiter | ✅ | [hrahmedamer](https://www.linkedin.com/in/hrahmedamer/) | ⏳ | ⛔ Off |
 | Mahmoud Salem | Business Partner | ⏳ initials | [mahmoud-salah-taman](https://www.linkedin.com/in/mahmoud-salah-taman-793976115/) | ⏳ | ⛔ Off |
 | Ibrahim Esam | UI/UX Designer | ⏳ initials | [ebrahim-esam-eldin](https://www.linkedin.com/in/ebrahim-esam-eldin/) | ⏳ | ⛔ Off |
-| Abdelrhman Shawky | Architect | ⏳ initials | ⏳ | ⏳ | ⛔ Off |
+| Abdelrhman Shawky | Architect | ⏳ initials | [abdelrhman-shawky](https://www.linkedin.com/in/abdelrhman-shawky-457712125/) | ⏳ | ⛔ Off |
 | Hisham Elamir | Senior Machine Learning Engineer | ⏳ initials | [hisham-elamir](https://www.linkedin.com/in/hisham-elamir/) | ⏳ | ⛔ Off |
 
 ⏳ means the icon shows on the site but is greyed out until the real link or photo is added. WhatsApp numbers are not published; the WhatsApp icon stays visible but disabled.
@@ -80,7 +80,7 @@ start index.html      # Windows
 ## 📝 Still to do
 
 - Photos for Mahmoud Salem, Ibrahim Esam, Abdelrhman Shawky and Hisham Elamir (they show initials for now). Add them to `images/` and swap the initials block for an `<img class="avatar">`.
-- LinkedIn and GitHub links for every member except Ahmed Khaled.
+- GitHub links for every member except Ahmed Khaled.
 - Real Discord and "Become a Member" links.
 
 ### Adding a member's link
